@@ -132,6 +132,21 @@ cd frontend && npm run dev   # Frontend (port 3000)
 
 See [LICENSE](LICENSE) for details.
 
+## Jason Mohab-Ali
+
+[Jason Mohab-Ali](https://jasonmohabali.nl) · [AI Buildprint](https://aibuildprint.nl/gratis)
+
+<a href="https://jasonmohabali.nl"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/website.gif" height="44" alt="Website of Jason Mohab-Ali"></a>
+<a href="https://www.youtube.com/@jasonmohabali"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/youtube.gif" height="44" alt="YouTube"></a>
+<a href="https://www.instagram.com/jasonmohabali/"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/instagram.gif" height="44" alt="Instagram"></a>
+<a href="https://www.linkedin.com/in/jasonmohab-ali/"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/linkedin.gif" height="44" alt="LinkedIn"></a>
+<a href="https://www.tiktok.com/@jason.mohabali"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/tiktok.gif" height="44" alt="TikTok"></a>
+<a href="https://www.threads.com/@jasonmohabali"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/threads.gif" height="44" alt="Threads"></a>
+<a href="https://aibuildprint.nl"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/ai-buildprint.gif" height="44" alt="AI Buildprint"></a>
+<a href="https://github.com/MHBL-WORLD/whatomate"><img src="https://raw.githubusercontent.com/Jasonmohab-ali/prestige-player/607fd13d7d69bc4576694534371384b7b82c5b64/docs/images/buttons/star.gif" height="44" alt="Star this project on GitHub"></a>
+
+[Prestige Player · MIT](https://github.com/Jasonmohab-ali/prestige-player/blob/607fd13d7d69bc4576694534371384b7b82c5b64/LICENSE)
+
 <!-- jason-projects:start -->
 
 ## More projects by Jason Mohab-Ali
